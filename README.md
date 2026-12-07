@@ -65,7 +65,7 @@ To run MAMBO using your own data, you will need at least one data set containing
 
 See `mambo_Tutorial()` for examples of running the model with data used in the manuscript. An html file of this tutorial also exists in the parent directory of this repository. You must clone the repo or download the file to open it.
 
-Updates to the tutorial: You can now run MAMBO on a single data set if you only want to model read occurrence probabilities and generate corresponding PCAs. In this case, just provide your ASV read counts to the 'resp.counts' argument, and set Bayesian = FALSE. There are also default labels for both response and predictor counts, so those arguments are no longer required. 
+**Updates to the tutorial:** You can now run MAMBO on a single data set if you only want to model read occurrence probabilities and generate corresponding PCAs. In this case, just provide your ASV read counts to the 'resp.counts' argument, and set Bayesian = FALSE. There are also default labels for both response and predictor counts, so those arguments are no longer required. 
 
 See below for a conceptual overview of the MAMBO workflow.
 
