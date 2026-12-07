@@ -61,9 +61,11 @@ mambotest:1.0.3
 6. Load MAMBO with library(mambo)
 
 ## Running MAMBO
-To run MAMBO using your own data, you will need two sets each of 1) ASV tables and 2) metadata files. You may also include optional taxonomy tables. The ASV tables should have samples as columns, ASVs as rows, and an empty A1 cell. The cell values should contain raw (untransformed) read counts. The taxonomy tables should have ASVs as rows and taxonomy ranks in subsequent columns, which each rank in its own column. 
+To run MAMBO using your own data, you will need at least one data set containing 1) an ASV table and 2) a metadata sheet. You may also include optional taxonomy tables. The ASV tables should have samples as columns, ASVs as rows, and an empty A1 cell. The cell values should contain raw (untransformed) read counts. The taxonomy tables should have ASVs as rows and taxonomy ranks in subsequent columns, which each rank in its own column. 
 
 See `mambo_Tutorial()` for examples of running the model with data used in the manuscript. An html file of this tutorial also exists in the parent directory of this repository. You must clone the repo or download the file to open it.
+
+Updates to the tutorial: You can now run MAMBO on a single data set if you only want to model read occurrence probabilities and generate corresponding PCAs. In this case, just provide your ASV read counts to the 'resp.counts' argument, and set Bayesian = FALSE. There are also default labels for both response and predictor counts, so those arguments are no longer required. 
 
 See below for a conceptual overview of the MAMBO workflow.
 
